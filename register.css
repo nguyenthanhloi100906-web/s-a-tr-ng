@@ -1,0 +1,303 @@
+body {
+    margin: 0;
+    background: #FFFEF4;
+    font-family: Arial;
+}
+
+/* ================= TOPBAR ================= */
+.topbar {
+    background: #0037C1;
+    color: white;
+    text-align: center;
+    padding: 8px 0;
+    font-size: 13px;
+}
+
+/* ================= HEADER ================= */
+.header {
+    border-bottom: 1px solid #dcdcdc;
+    padding: 12px 0;
+    background: white;
+}
+
+.header-inner {
+    width: 1200px;
+    max-width: 92%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 32px;
+    font-weight: 700;
+    color: #003a8c;
+}
+
+.nav {
+    display: flex;
+    gap: 26px;
+}
+
+.nav a {
+    font-size: 15px;
+    font-weight: 600;
+    color: #003a8c;
+    cursor: pointer;
+}
+
+.icons img {
+    width: 22px;
+    margin-left: 14px;
+    cursor: pointer;
+}
+
+/* ================= REGISTER SECTION ================= */
+.register-section {
+    width: 1200px;
+    max-width: 92%;
+    margin: 50px auto 120px auto;
+}
+
+.title {
+    font-size: 32px;
+    font-weight: 700;
+    color: #003A8C;
+}
+
+.subtitle {
+    color: #666;
+    font-size: 14px;
+    margin-bottom: 30px;
+}
+
+/* BENEFITS */
+.benefit-box {
+    background: #C5F2E8;
+    border-radius: 5px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    padding: 20px 0;
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.benefit-item img {
+    height: 28px;
+    margin-bottom: 5px;
+}
+
+.benefit-item p {
+    color: #003a8c;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+/* FORM */
+.register-box {
+    width: 520px;
+    margin-left: 240px;
+}
+
+.register-box label {
+    display: block;
+    margin-top: 14px;
+    font-weight: 600;
+    color: #003a8c;
+}
+
+.register-box input {
+    width: 100%;
+    height: 46px;
+    border: none;
+    border-bottom: 2px solid #cfcfcf;
+    background: transparent;
+    font-size: 15px;
+    margin-top: 4px;
+}
+
+.register-box input:focus {
+    outline: none;
+    border-bottom-color: #003a8c;
+}
+
+.btn-register {
+    width: 100%;
+    height: 46px;
+    margin-top: 22px;
+    background: #0049D1;
+    border: none;
+    border-radius: 4px;
+    color: white;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.register-line {
+    margin-top: 20px;
+    text-align: center;
+    font-size: 14px;
+}
+
+.register-line a {
+    color: #0037C1;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+/* Bottom decor line */
+.bottom-decor {
+    width: 100%;
+    height: 6px;
+    background: repeating-linear-gradient(90deg, #0049D1 0 14px, transparent 14px 22px);
+    margin-top: 26px;
+}
+/* ===== Global ===== */
+body {
+    font-family: Arial, sans-serif;
+    background: #FDFDF6;
+    margin: 0;
+    padding: 0;
+    color: #002B8E;
+}
+
+.topbar {
+    background: #0036D4;
+    color: white;
+    padding: 6px 0;
+    text-align: center;
+    font-size: 14px;
+}
+
+/* ===== HEADER ===== */
+.header {
+    width: 100%;
+    background: white;
+    border-bottom: 1px solid #DDD;
+}
+
+.header-inner {
+    max-width: 1250px;
+    margin: auto;
+    padding: 14px 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    color: #002B8E;
+}
+
+.nav {
+    display: flex;
+    gap: 28px;
+}
+
+.nav a {
+    font-size: 15px;
+    cursor: pointer;
+}
+
+/* ===== REGISTER SECTION ===== */
+.register-section {
+    max-width: 700px;
+    margin: auto;
+    padding: 50px 0;
+    text-align: left;
+}
+
+.title {
+    font-size: 32px;
+    font-weight: bold;
+    margin-bottom: 6px;
+}
+
+.subtitle {
+    font-size: 14px;
+    margin-bottom: 30px;
+}
+
+/* ===== BENEFIT BOX ===== */
+.benefit-box {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    padding: 20px;
+    background: #C9F0EA;
+    border-radius: 6px;
+    margin-bottom: 40px;
+}
+
+.benefit-item {
+    text-align: center;
+    font-size: 13px;
+}
+
+.benefit-item img {
+    height: 32px;
+    margin-bottom: 6px;
+}
+
+/* ===== FORM ===== */
+.register-box {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.register-box label {
+    margin-top: 8px;
+    font-size: 14px;
+}
+
+.register-box input {
+    padding: 12px;
+    border: none;
+    border-bottom: 1px solid #AAA;
+    background: transparent;
+    font-size: 14px;
+    outline: none;
+}
+
+.btn-register {
+    margin-top: 20px;
+    width: 100%;
+    padding: 12px;
+    background: #1D4ED8;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.btn-register:hover {
+    background: #153AA6;
+}
+
+.register-line {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.register-line a {
+    color: #1D4ED8;
+    text-decoration: none;
+}
+
+.bottom-decor {
+    margin-top: 30px;
+    height: 4px;
+    width: 100%;
+    background: repeating-linear-gradient(
+        90deg,
+        #0036D4 0,
+        #0036D4 16px,
+        transparent 16px,
+        transparent 26px
+    );
+}
